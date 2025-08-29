@@ -1,0 +1,6 @@
+# docker-composeをコピーして作ったのを入れるところ
+compose_list/*/
+!compose_list/
+
+# 作ったやつのリスト
+compose.json
